@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">华阳100A内置高德地图移除恢复工具2.1</string>
+    <string name="app_sub">v2.1 · 90APT，若系统不是100A，推荐去4S免费升级到100A系统</string>
+
+    <string name="env_title">环境检测</string>
+    <string name="check_adb">ADB 连接</string>
+    <string name="check_amap_app">高德地图</string>
+    <string name="check_nav">/system/app/Navigation</string>
+    <string name="check_amap">内部存储 / amapauto9</string>
+    <string name="btn_refresh">重新检测</string>
+
+    <string name="btn_remove">一键移除</string>
+    <string name="btn_exit">退出</string>
+    <string name="btn_restore">一键恢复</string>
+    <string name="btn_reboot">重启车机</string>
+    <string name="restore_tip">请用手机浏览器扫码，上传「华阳100A内置高德.zip」恢复包</string>
+    <string name="warn_text">本程序用于移除华阳100A内置高德地图，实现自由安装高德地图能力，不要后悔。</string>
+    <string name="log_title">运行日志</string>
+</resources>
