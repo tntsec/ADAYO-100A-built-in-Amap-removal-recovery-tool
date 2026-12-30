@@ -1,4 +1,4 @@
-# 华阳100A内置高德地图移除恢复工具 2.1
+# 华阳100A内置高德地图移除恢复工具 
 
 ADAYO 100A built-in Amap removal recovery tool
 
